@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "pethaus",
+    "slug": "pethaus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/logobranca.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./src/assets/images/logocanine.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pethaus.app",
+      "associatedDomains": ["applinks:pethaus.com.br", "applinks:www.pethaus.com.br"],
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "O pethaus precisa acessar sua galeria de fotos para enviar documentos de validação de artista.",
+        "NSCameraUsageDescription": "O pethaus precisa acessar sua câmera para capturar documentos de validação de artista.",
+        "NSPhotoLibraryAddUsageDescription": "O pethaus precisa salvar fotos na sua galeria."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/logocanine.png",
+        "backgroundColor": "#ffffff"
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "pethaus.com.br",
+              "pathPrefix": "/song"
+            },
+            {
+              "scheme": "https",
+              "host": "www.pethaus.com.br",
+              "pathPrefix": "/song"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ],
+      "package": "com.pethaus.app",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./src/assets/images/logocanine.png"
+    },
+    "scheme": "pethaus",
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "60c0253f-b7cf-4b17-a66f-3dfded72a04c"
+      },
+      "apiUrl": "https://app.pethaus.com.br/api"
+    }
+  }
+}
